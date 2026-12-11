@@ -28,7 +28,6 @@ public class PedroAuto extends LinearOpMode {
     private final Pose start = poseFactory.of(24, 24, 90);
     private final Pose starttoscore = poseFactory.of(56.9824, 109.0216, 270);
     private final Pose starttoscoreControl1 = poseFactory.of(0, 138.8631, 0);
-
     public Path starttoscore() {
         return Paths.curve(start, starttoscoreControl1, starttoscore).linear(start, starttoscore);
     }
