@@ -1,4 +1,20 @@
-
+/*
+* Instructions for doing autonomous:
+* 1. Open the pedroPathing visualizer on a wesbite
+* 2. Make sure the starting pose for the bot on the site is the same as the startPose (Seen below)
+* 3. Draw out your path. Use control points to make the line curvy and whatnot
+* 4. Make sure the bot does not hit anything on the path
+* 5. Not super important, but play around the the types of heading pathing like linear, constant, etc.
+* 6. Once done, click export, then java
+* 7. Copy the poses
+* 8. Paste them with all the other poses in AutoPaths.java
+* 9. Replace poseFactory with p in the poses
+* 10. Copy the path
+* 11. Paste the path into the designated paths section in AutoPaths.Java
+* 12. Get rid of the first part of the path after "return" (Whatever's red)
+* 13. Add the path into this file with all the other followers in their same format
+* 14. Upload to bot!
+* */
 package org.firstinspires.ftc.teamcode;
 
 import com.pedropathing.follower.Follower;
@@ -32,8 +48,8 @@ public class PedroAutoDeluxe extends LinearOpMode {
 
                 // List paths in the order they should execute
 
-                follow(follower, paths.startToScore()),
-                follow(follower, paths.scoreToFlower())
+                follow(follower, paths.testPath2())
+
 
         );
     }
@@ -50,7 +66,7 @@ public class PedroAutoDeluxe extends LinearOpMode {
 
         follower = Constants.create(hardwareMap);
 
-        follower.setPose(paths.startPose);
+        follower.setPose(paths.startPose);  // Pose reffered to in the instructions. Can be seen in Auto Paths
         follower.update();
 
         telemetry.addLine("Pedro Autonomous Ready");
